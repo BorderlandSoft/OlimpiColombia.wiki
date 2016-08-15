@@ -1,4 +1,4 @@
-[[[http://i0.wp.com/www.controlcommandescape.com/wp-content/uploads/2014/10/AppIcon.png|height=210px|width=210px]]](https://github.com/BorderlandSoft)
+[[http://i0.wp.com/www.controlcommandescape.com/wp-content/uploads/2014/10/AppIcon.png|height=210px|width=210px]]
 
 Menu Principal
 ===============
@@ -9,6 +9,7 @@ Menu Principal
 ## DJango
 - [[Instalación del Proyecto]]
 - [[Ejecución Local del Sitio]]
+- [[Configuración de la base de datos]]
 
 ## Heroku
 - [[Montar Aplicación en Heroku]]
