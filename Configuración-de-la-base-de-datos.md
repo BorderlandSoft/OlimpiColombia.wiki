@@ -10,7 +10,12 @@
  ```
 
 ## Actualizar el modelo de la base de datos
-```
-$ python manage.py makemigrations OlimpiColombiaSite
-$ python manage.py migrate
-```
+1. Crear el archivo de migración
+ ```
+ $ python manage.py makemigrations OlimpiColombiaSite
+ ```
+
+1. Migrar la base de datos
+ ```
+ $ python manage.py migrate
+ ```
