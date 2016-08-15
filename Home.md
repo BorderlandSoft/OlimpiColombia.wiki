@@ -1,10 +1,6 @@
 Menu Principal
 ===============
 
-
-Menu Principal
-===============
-
 ## Phyton
 - [[Instalación de Python]]
 
