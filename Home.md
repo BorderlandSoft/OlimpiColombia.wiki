@@ -4,11 +4,11 @@ Menu Principal
 ## Phyton
 - [[Instalación de Python]]
 
-## DJango
+## Django
 - [[Instalación del Proyecto]]
 - [[Ejecución Local del Sitio]]
 - [[Configuración de la base de datos]]
-- [[Otras acciones en DJango]]
+- [[Otras acciones en Django]]
 
 ## Heroku
 - [[Instalación de Heroku]]
