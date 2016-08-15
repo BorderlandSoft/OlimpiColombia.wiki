@@ -12,4 +12,5 @@ Menu Principal
 - [[Configuración de la base de datos]]
 
 ## Heroku
-- [[Montar Aplicación en Heroku]]
+- [[Instalación de Heroku]]
+- [[Configurando la base de datos en Heroku]]
