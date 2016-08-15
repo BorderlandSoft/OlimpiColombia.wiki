@@ -13,7 +13,13 @@
  $ heroku open
  ```
 
-**Consejo:** Si la cuenta de Heroku es gratuita y la aplicación no se está utilizando, se recomienda bajar el dyno
+##Apagar el Dyno
+Si la cuenta de Heroku es gratuita y la aplicación no se está utilizando, se recomienda bajar el dyno
  ```
  $ heroku ps:scale web=0
  ```
+
+##Mostrar el log
+```
+$ heroku logs --tail
+```
