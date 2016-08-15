@@ -6,6 +6,7 @@
  $ python -m pip install -U pip
  $ pip uninstall setuptools
  $ pip install setuptools
+ $ pip install virtualenv
  ```
 
 ## (Windows) Habilitar PowerShell para ejecución de otros ambientes
