@@ -1,3 +1,4 @@
+## Nueva base de datos
 1. Crear las tablas de Django
  ```
  $ python manage.py migrate
@@ -7,3 +8,9 @@
  ```
  $ python manage.py createsuperuser
  ```
+
+## Actualizar el modelo de la base de datos
+```
+$ python manage.py makemigrations OlimpiColombiaSite
+$ python manage.py migrate
+```
