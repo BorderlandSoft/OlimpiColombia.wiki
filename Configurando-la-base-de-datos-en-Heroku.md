@@ -1,6 +1,13 @@
-De la misma maner que la página [[Configuración de la base de datos]], solo que precede de `heroku run`
+De la misma manera que la página [[Configuración de la base de datos]], solo que precede de `heroku run`
+
+## Nueva base de datos
 ```
 $ heroku run python manage.py migrate
 $ heroku run python manage.py createsuperuser
 ```
 
+## Actualizar el modelo de la base de datos
+Como el archivo de migración se subió del repositorio, solo es necesario el comando `migate`
+```
+$ heroku run python manage.py migrate
+```
