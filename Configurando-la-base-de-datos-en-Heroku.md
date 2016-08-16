@@ -11,3 +11,10 @@ Como el archivo de migración se subió del repositorio, solo es necesario el co
 ```
 $ heroku run python manage.py migrate
 ```
+
+## Reiniciar las migraciones
+```
+$ heroku pg:reset DATABASE
+$ heroku run python manage.py migrate --fake OlimpiColombiaSite zero
+$ heroku run python manage.py migrate
+```
