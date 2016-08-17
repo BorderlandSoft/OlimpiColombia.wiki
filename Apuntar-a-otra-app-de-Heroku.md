@@ -1,3 +1,5 @@
+Si se necesita publicar en otra aplicación, desde la misma máquina con el mismo repositorio Git:
+
 1. Remover el viejo remote
  ```
  $ git remote rm heroku
