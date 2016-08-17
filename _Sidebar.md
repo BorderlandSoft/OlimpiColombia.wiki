@@ -16,3 +16,4 @@ Menu Principal
 - [[Instalación de Heroku]]
 - [[Configurando la base de datos en Heroku]]
 - [[Despliegue en Heroku]]
+- [[Apuntar a otra app de Heroku]]
