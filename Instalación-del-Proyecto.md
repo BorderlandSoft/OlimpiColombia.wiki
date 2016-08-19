@@ -16,17 +16,18 @@ $ virtualenv env
 
 1. Activar el ambiente
 
- **Windows**
+ ### PowerShell o CMD
+
  ```
  > env\Scripts\activate
  ```
 
- **Mac o Linux**
+ ### Bash
  ```
- $ source env/bin/activate
+ $ . env/bin/activate
  ```
 
- En la terminal les debe aparecer `(env)` al lado izquiero de cada instrucción. Para salir del ambiente, digitan
+ En la terminal les debe aparecer `(env)` al lado izquierdo o superior de cada instrucción. Para salir del ambiente:
  ```
 (env) $ deactivate
 ```
