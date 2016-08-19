@@ -9,3 +9,8 @@ Si se necesita publicar en otra aplicación, desde la misma máquina con el mism
  ```
  $ heroku git:remote -a appname
  ```
+
+Para saber a cual aplicación se está apuntando:
+```
+$ heroku apps:info
+```
