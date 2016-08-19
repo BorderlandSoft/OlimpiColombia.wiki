@@ -23,6 +23,8 @@ $ virtualenv env
  ```
 
  ### Bash
+ Si estás en Windows, reemplazar `bin` por `Scripts`
+
  ```
  $ . env/bin/activate
  ```
