@@ -20,7 +20,7 @@ Instalarlo con el asistente (No requiere alguna configuración especial). Si que
 1. Diligenciar sus credenciales de la universidad. El usuario **No** debe llevar el dominio *@uniandes.edu.co*
 1. Si están en su máquina personal, habilitar el *checkbox* **Save Settings**
 
-Listo. Para verificar que la conexión a la VPN se realizó se puede verificar:
+Listo. Para verificar que la conexión a la VPN se realizó se puede verificar con alguna de estas opciones:
 * En la barra de tareas el icono de Pulse Secure debe aparecer una flecha
 * El ping hacia **miso4101-6.virtual.uniandes.edu.co** responde correctamente
 
