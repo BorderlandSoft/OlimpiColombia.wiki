@@ -17,3 +17,6 @@ Menu Principal
 - [[Configurando la base de datos en Heroku]]
 - [[Despliegue en Heroku]]
 - [[Apuntar a otra app de Heroku]]
+
+## JIRA
+- [[Acceso al servidor de JIRA]]
