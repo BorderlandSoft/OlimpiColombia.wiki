@@ -1,14 +1,21 @@
-5. Subir cambios de la rama `master`
+## Subir cambios
+
+### De la rama `master`
  ```
  $ git push heroku master
  ```
 
-6. Escalar un dyno
+### De otro *branch*
+ ```
+ $ git push heroku nombreBranch:master
+ ```
+
+## Escalar un dyno
  ```
  $ heroku ps:scale web=1
  ```
 
-7. Abrir la aplicación en el navegador
+## Abrir la aplicación en el navegador
  ```
  $ heroku open
  ```
