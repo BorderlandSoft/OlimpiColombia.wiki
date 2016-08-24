@@ -3,8 +3,20 @@ De la misma manera que la página [[Configuración de la base de datos]], solo q
 ## Nueva base de datos
 ```
 $ heroku run python manage.py migrate
+```
+
+### Crear Super usuario especificando
+#### El usuario, correo y contraseña
+```
 $ heroku run python manage.py createsuperuser
 ```
+
+#### Solo la contraseña
+```
+$ heroku run python manage.py createsuperuser --username borderlandsoftadmin --email admin@borderlandsoft.com
+```
+
+
 
 ## Actualizar el modelo de la base de datos
 Como el archivo de migración se subió del repositorio, solo es necesario el comando `migate`
