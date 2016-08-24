@@ -3,6 +3,8 @@
 Menu Principal
 ===============
 
+[[Home]]
+
 ## Git
 - [[Actualizar branch con últimos cambios de master]]
 
