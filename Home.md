@@ -1,6 +1,9 @@
 Menu Principal
 ===============
 
+## Sistema Operativo
+- [[Variables de Entorno]]
+
 ## Git 
 - [[Actualizar branch con últimos cambios de master]]
 
