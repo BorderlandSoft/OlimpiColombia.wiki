@@ -5,6 +5,9 @@ Menu Principal
 
 [[Home]]
 
+## Sistema Operativo
+- [[Variables de Entorno]]
+
 ## Git
 - [[Actualizar branch con últimos cambios de master]]
 
