@@ -25,3 +25,6 @@ Menu Principal
 
 ## JIRA
 - [[Acceso al servidor de JIRA]]
+
+## PyCharm
+- [[Problemas con el Explorador de Archivos de PyCharm]]
