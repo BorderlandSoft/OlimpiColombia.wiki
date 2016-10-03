@@ -5,7 +5,7 @@
  $ heroku login
  ```
 
-4. Referenciar la aplicación de Heroku
+1. Referenciar la aplicación de Heroku
 
  **Si no existe, se debe crear con un nombre único**
  ```
@@ -16,3 +16,7 @@
  ```
  $ git remote add master git@heroku.com:nombreProyectoCreado.git
  ```
+
+```
+$ heroku git:remote -a nombreProyectoCreado
+```
