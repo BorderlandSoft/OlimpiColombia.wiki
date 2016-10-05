@@ -1,3 +1,8 @@
+Agregar complemento a Heroku 
+```
+$ heroku addons:add heroku-postgresql
+```
+
 De la misma manera que la página [[Configuración de la base de datos]], solo que precede de `heroku run`
 
 ## Nueva base de datos
