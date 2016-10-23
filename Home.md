@@ -1,4 +1,4 @@
-> Esta Wiki dejó de recibir soporte el 5 de Octubre e 2016. Para ver la documentación más reciente, por favor revise la Wiki del proyecto [SonidosLibres](https://github.com/BorderlandSoft/SonidosLibres/wiki)
+> Esta Wiki dejó de recibir soporte el 5 de Octubre de 2016. Para ver la documentación más reciente, por favor revise la Wiki del proyecto [SonidosLibres](https://github.com/BorderlandSoft/SonidosLibres/wiki)
 ------------------
 
 Menu Principal
